@@ -1,0 +1,15 @@
+Guest:
+  display_name: '&7Guest'
+  priority: 0
+Member:
+  display_name: '&aMember'
+  priority: 10
+VIP:
+  display_name: '&bVIP'
+  priority: 20
+Admin:
+  display_name: '&cAdmin'
+  priority: 100
+groups:
+  ea777a0d-89c0-47f0-a07e-37c43ce1047c:
+  - admin

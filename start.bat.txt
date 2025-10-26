@@ -1,0 +1,5 @@
+@echo off
+echo Starting Minecraft server...
+pause
+java -Xmx2G -Xms2G -jar paper-1.21.10-xyz.jar nogui
+pause
